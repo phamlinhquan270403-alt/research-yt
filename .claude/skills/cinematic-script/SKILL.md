@@ -50,7 +50,7 @@ Kiểm tra: mỗi 60–90 giây có ít nhất một câu hỏi mới được m
 2. Đi qua `references/checklist.md`, ghi điểm từng mục.
 
 ### 7. Giao
-Lưu vào thư mục người dùng chỉ định (mặc định `G:/research niches/scripts/<slug>/`): `fact-sheet.md`, `beats.md`, `script.md`, kèm điểm checklist và kết quả lint. Báo lại: thời lượng ước tính, 3 tiêu đề gợi ý, điểm yếu còn lại.
+Lưu vào thư mục người dùng chỉ định (mặc định `G:/qhstudio/research/research niches/scripts/<slug>/`): `fact-sheet.md`, `beats.md`, `script.md`, kèm điểm checklist và kết quả lint. Báo lại: thời lượng ước tính, 3 tiêu đề gợi ý, điểm yếu còn lại.
 
 ## Nguyên tắc không được phá
 - **Sự thật trước, kịch tính sau.** Không bịa để tăng kịch tính. Kịch tính đến từ cách sắp xếp và chi tiết thật.

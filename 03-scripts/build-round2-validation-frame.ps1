@@ -1,5 +1,5 @@
 param(
-    [string]$DataDir = "G:\research niches\02-data",
+    [string]$DataDir = "G:\qhstudio\research\research niches\02-data",
     [datetime]$AsOf = [datetime]'2026-11-02',
     [int]$MinDurationSeconds = 480
 )

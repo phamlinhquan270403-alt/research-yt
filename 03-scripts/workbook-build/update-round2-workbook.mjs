@@ -2,7 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { FileBlob, SpreadsheetFile } from "@oai/artifact-tool";
 
-const root = "G:/research niches";
+const root = "G:/qhstudio/research/research niches";
 const dataDir = path.join(root, "02-data");
 const workbookPath = path.join(root, "01-bao-cao", "youtube_niche_data_report.xlsx");
 const font = "Arial";

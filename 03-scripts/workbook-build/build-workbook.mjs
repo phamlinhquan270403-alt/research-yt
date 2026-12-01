@@ -2,7 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { SpreadsheetFile, Workbook } from "@oai/artifact-tool";
 
-const rootDir = "G:/research niches";
+const rootDir = "G:/qhstudio/research/research niches";
 const dataDir = path.join(rootDir, "02-data");
 const outputDir = path.join(rootDir, "01-bao-cao");
 const outputPath = path.join(outputDir, "youtube_niche_data_report.xlsx");

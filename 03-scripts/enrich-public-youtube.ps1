@@ -1,5 +1,5 @@
 param(
-    [string]$DataDir = "G:\research niches\02-data",
+    [string]$DataDir = "G:\qhstudio\research\research niches\02-data",
     [int]$MinDurationSeconds = 480,
     [string]$InputCsv = "discovery-raw.csv",
     [string]$OutputPrefix = "longform-enriched",

@@ -1,5 +1,5 @@
 param(
-    [string]$OutDir = "G:\research niches\02-data",
+    [string]$OutDir = "G:\qhstudio\research\research niches\02-data",
     [int]$LimitPerQuery = 10,
     [string]$QueryFile = "",
     [string]$OutputPrefix = "discovery",

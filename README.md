@@ -1,7 +1,7 @@
 # Nghiên cứu niche YouTube
 
 Tất cả nghiên cứu niche (faceless, long-form, thị trường Mỹ) nằm ở đây.
-Tool làm video nằm ở `G:\threejs-youtube` (xem cuối file).
+Tool làm video nằm ở `G:\qhstudio\tools\threejs-youtube` (xem cuối file).
 
 ## Cấu trúc
 
@@ -40,7 +40,7 @@ Có **2 hướng nghiên cứu** song song, tiêu chí khác nhau:
 | Kết luận | Làm trước: **Tâm lý học kiểu Paint** hoặc **Thần thoại "Every X Explained"** | Ứng viên chính: **AI physical infrastructure** (data center, chip, điện, làm mát). Dự phòng: Water & civic systems, Business mechanics |
 | Bước tiếp | Chọn 1 niche rồi làm video thử | **Vòng 3 đang chờ duyệt**: phân tích 8–12 video đối thủ, khóa format hình, backlog 12 chủ đề |
 
-Ngoài ra có concept riêng **"Đảo 10 người"** (kinh tế qua câu chuyện trên đảo) đang làm demo, chưa xác thực thị trường: `G:\researchyt\context.md`.
+Ngoài ra có concept riêng **"Đảo 10 người"** (kinh tế qua câu chuyện trên đảo) đang làm demo, chưa xác thực thị trường: `G:\qhstudio\research\researchyt\context.md`.
 
 Cảnh báo chung từ cả hai báo cáo:
 - YPP hiện cần 1.000 sub + 4.000 giờ xem/12 tháng; **từ 01/02/2027 tăng lên 8.000 giờ** cho kênh mới.
@@ -62,10 +62,10 @@ Tên file trong `02-data/` theo tiền tố:
 
 ## Chạy lại script
 
-Cần `yt-dlp` trong PATH. Các script mặc định đọc/ghi vào `G:\research niches\02-data` (đổi bằng tham số `-DataDir` / `-OutDir`).
+Cần `yt-dlp` trong PATH. Các script mặc định đọc/ghi vào `G:\qhstudio\research\research niches\02-data` (đổi bằng tham số `-DataDir` / `-OutDir`).
 
 ```powershell
-cd "G:\research niches\03-scripts"
+cd "G:\qhstudio\research\research niches\03-scripts"
 .\collect-public-youtube.ps1      # quét tìm kiếm
 .\enrich-public-youtube.ps1       # lấy ngày đăng, view chi tiết
 .\combine-and-cluster.ps1         # gộp + chia cụm vi-niche
@@ -77,9 +77,9 @@ node workbook-build\build-workbook.mjs   # dựng lại file xlsx + charts
 ## Còn thiếu
 
 - Dữ liệu thô của hướng A (`reference/thi-truong-2026-10/`: `scan1-3.json`, `chans*.json`, `sel.json`) **không có trên máy này**. Báo cáo `0_...md` vẫn đầy đủ kết luận.
-- Bản gốc `0_...md` nằm trong git repo `G:\threejs-youtube\capcut-automation\docs\nghien-cuu-niche.md`; bản ở đây là bản sao ngày 05/11. Sửa thì sửa bản gốc.
+- Bản gốc `0_...md` nằm trong git repo `G:\qhstudio\tools\threejs-youtube\capcut-automation\docs\nghien-cuu-niche.md`; bản ở đây là bản sao ngày 05/11. Sửa thì sửa bản gốc.
 
-## Tool YouTube (ở `G:\threejs-youtube`)
+## Tool YouTube (ở `G:\qhstudio\tools\threejs-youtube`)
 
 | Tool | Làm gì |
 |---|---|
